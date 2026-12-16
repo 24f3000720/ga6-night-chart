@@ -1,2 +1,6 @@
 2026-12-16 07:03:08 [aws] polling /night-chart-status every 30s for 388612s
 2026-12-16 07:03:08 EVENT [info] started: Watcher started on aws: checking every 30s
+2026-12-16 07:03:10 status error: RuntimeError status HTTP 403
+2026-12-16 07:03:40 status error: RuntimeError status HTTP 403
+2026-12-16 07:04:11 status error: RuntimeError status HTTP 403
+2026-12-16 07:04:11 EVENT [error] status_error: 3 status checks in a row failed (RuntimeError: status HTTP 403)
