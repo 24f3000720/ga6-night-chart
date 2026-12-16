@@ -38,5 +38,13 @@
   "level": "error",
   "kind": "status_error",
   "text": "3 status checks in a row failed (RuntimeError: status HTTP 403)"
+ },
+ {
+  "id": "1797404749122-aws",
+  "t": "2026-12-16T07:05:49Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "auth_error",
+  "text": "GA6 rejected the chart link on aws (HTTP 401/403). Sign in on the exam page and give the watcher a fresh 'Open your chart' link."
  }
 ]
