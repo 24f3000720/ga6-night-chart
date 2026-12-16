@@ -110,5 +110,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797405057808-aws",
+  "t": "2026-12-16T07:10:57Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "status_error",
+  "text": "3 status checks in a row failed (RuntimeError: status HTTP 403)"
  }
 ]
