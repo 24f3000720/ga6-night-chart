@@ -43,3 +43,6 @@
 2026-12-16 07:10:59 EVENT [error] auth_error: GA6 rejected the chart link on aws (HTTP 401/403). Sign in on the exam page and give the watcher a fresh 'Open your chart' link.
 2026-12-16 07:11:31 [aws] polling /night-chart-status every 30s for 388109s
 2026-12-16 07:11:31 EVENT [info] started: Watcher started on aws: checking every 30s
+2026-12-16 07:11:33 no chart open
+2026-12-16 07:11:43 [aws] polling /night-chart-status every 30s for 388098s
+2026-12-16 07:11:43 EVENT [info] started: Watcher started on aws: checking every 30s
