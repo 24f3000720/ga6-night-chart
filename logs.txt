@@ -25,3 +25,5 @@
 2026-12-16 07:07:45 EVENT [error] status_error: 3 status checks in a row failed (RuntimeError: status HTTP 403)
 2026-12-16 07:07:47 AUTH FAILURE: GA6 rejected the quizSign — refresh the GA6_QUERY secret
 2026-12-16 07:07:47 EVENT [error] auth_error: GA6 rejected the chart link on aws (HTTP 401/403). Sign in on the exam page and give the watcher a fresh 'Open your chart' link.
+2026-12-16 07:08:18 [aws] polling /night-chart-status every 30s for 388302s
+2026-12-16 07:08:18 EVENT [info] started: Watcher started on aws: checking every 30s
