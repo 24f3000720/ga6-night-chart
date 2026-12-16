@@ -39,3 +39,5 @@
 2026-12-16 07:10:27 status error: RuntimeError status HTTP 403
 2026-12-16 07:10:57 status error: RuntimeError status HTTP 403
 2026-12-16 07:10:57 EVENT [error] status_error: 3 status checks in a row failed (RuntimeError: status HTTP 403)
+2026-12-16 07:10:59 AUTH FAILURE: GA6 rejected the quizSign — refresh the GA6_QUERY secret
+2026-12-16 07:10:59 EVENT [error] auth_error: GA6 rejected the chart link on aws (HTTP 401/403). Sign in on the exam page and give the watcher a fresh 'Open your chart' link.
