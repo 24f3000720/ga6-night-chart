@@ -1,0 +1,2 @@
+2026-12-16 07:03:08 [aws] polling /night-chart-status every 30s for 388612s
+2026-12-16 07:03:08 EVENT [info] started: Watcher started on aws: checking every 30s
