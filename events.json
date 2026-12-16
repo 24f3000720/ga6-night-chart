@@ -54,5 +54,13 @@
   "level": "info",
   "kind": "started",
   "text": "Watcher started on aws: checking every 30s"
+ },
+ {
+  "id": "1797404803171-aws",
+  "t": "2026-12-16T07:06:43Z",
+  "host": "aws",
+  "level": "info",
+  "kind": "started",
+  "text": "Watcher started on aws: checking every 30s"
  }
 ]
