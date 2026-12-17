@@ -4723,3 +4723,6 @@
 2026-12-17 20:12:34 no chart open
 2026-12-17 20:13:05 chart is OPEN (best so far 0, attempt 1/8)
 2026-12-17 20:13:05 EVENT [success] chart_open: Chart is OPEN — aws watcher is extracting and submitting now
+2026-12-17 20:13:32 extraction incomplete (assignment='ENTIAL', 0/? dates); trying LLM fallback
+2026-12-17 20:13:32 attempt failed: RuntimeError could not extract assignment/values (assignment='ENTIAL', dates=0)
+2026-12-17 20:13:32 EVENT [error] attempt_failed: Attempt 1/8 failed: RuntimeError: could not extract assignment/values (assignment='ENTIAL', dates=0)
