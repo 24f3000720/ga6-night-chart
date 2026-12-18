@@ -366,5 +366,13 @@
   "level": "error",
   "kind": "attempt_cap",
   "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797628579933-aws",
+  "t": "2026-12-18T21:16:19Z",
+  "host": "aws",
+  "level": "error",
+  "kind": "attempt_cap",
+  "text": "All 8 attempts used while the chart was open; still watching"
  }
 ]
