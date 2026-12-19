@@ -11180,3 +11180,7 @@
 2026-12-19 21:30:01 no chart open
 2026-12-19 21:30:32 no chart open
 2026-12-19 21:31:03 no chart open
+2026-12-19 21:31:36 no chart open
+2026-12-19 21:32:06 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-19 21:32:06 attempt cap reached; still watching status
+2026-12-19 21:32:06 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
