@@ -414,5 +414,13 @@
   "level": "error",
   "kind": "attempt_cap",
   "text": "All 8 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797793219490-aws",
+  "t": "2026-12-20T19:00:19Z",
+  "host": "aws",
+  "level": "warn",
+  "kind": "stopped",
+  "text": "Watcher on aws reached the end of its window and stopped"
  }
 ]

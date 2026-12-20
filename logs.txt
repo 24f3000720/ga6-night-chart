@@ -14040,3 +14040,5 @@
 2026-12-20 18:58:43 no chart open
 2026-12-20 18:59:17 no chart open
 2026-12-20 18:59:47 no chart open
+2026-12-20 19:00:19 poll window ended
+2026-12-20 19:00:19 EVENT [warn] stopped: Watcher on aws reached the end of its window and stopped
